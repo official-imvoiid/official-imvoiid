@@ -13,7 +13,7 @@ Apart from tech, I'm into: **3D Modeling & Editing**, **Anime**, **Manga**
 
 **Fun Fact:**  
 - My favorite anime is **Bungou Stray Dogs**. 
-- My favorite character is **Dazai**.
+- My favorite character is **Guts** & **Dazai**.
 - I don’t like **Tea**.
 
 ### 🚀 Tech Stack
